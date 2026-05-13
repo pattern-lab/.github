@@ -22,7 +22,7 @@ If you're reading this from inside a modern design system codebase and the words
 
 The code, releases, and history remain on GitHub and on npm under the `@pattern-lab` scope. Forks are welcome and unrestricted under the MIT license.
 
-For new projects, the community has largely scattered to the far corners of industry. CSS Custom Properties and Design Tokens and framework-native component documentation is now the norm. 
+For new projects, the community has largely scattered to the far corners of industry. CSS Custom Properties, design tokens, and framework-native component documentation is now the norm. We rejoice! 
 
 - Brad Frost's book, [*Atomic Design*](https://atomicdesign.bradfrost.com/), remains free to read online and continues to be the canonical reference for the methodology that started all of this.
 - Brian Muenzenmeyer's book, [*Approachable Open Source*](https://approachableopensource.com), synthesizes many of the lessons learned across the years of stewarding Pattern Lab and projects like it. Both are a fitting place to take what was learned here forward.
